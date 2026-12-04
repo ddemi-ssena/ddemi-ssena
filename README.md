@@ -1,25 +1,26 @@
 ## Hey, I’m Sena 🪷 
 
-### Computer Engineering Student | AI & Data-Oriented Software Developer
+### Junior AI/ML Engineer · NLP & LLM · Python, FastAPI, PyTorch
 
-I am a final-year Computer Engineering student interested in building AI-powered
-systems that go beyond model accuracy and focus on **supporting real-world
-decision-making**, while continuously exploring different areas of software and
-AI development.
+I'm a Computer Engineering graduate (2026) who builds AI systems that run beyond the notebook:
+from data pipelines and model training to APIs and deployment. My main focus is **NLP and LLM
+applications**, especially for Turkish text, backed by a solid base in data engineering and computer vision.
 
-I enjoy working at the intersection of **artificial intelligence, analytics, and
-software engineering**, where data is transformed into insights that are
-interpretable, actionable, and ethically grounded. Through my projects, I like
-experimenting with different technologies, domains, and problem settings,.
+- 💼 Previously **Software Development Intern at Etiya**: fine-tuned a Turkish transformer model and shipped it as a FastAPI service integrated with Spring Boot
+- 🎓 B.Sc. Computer Engineering, İSTUN (full scholarship) · SoftITo Data Analytics Program
+- 🔎 **Open to Junior AI/ML Engineer, NLP Engineer and Data Scientist roles** (Istanbul / remote)
 
 ---
 
-## 💻 Areas of Interest
-- Artificial Intelligence & Machine Learning  
-- Data Analytics & Decision Support Systems  
-- Computer Vision & NLP  
-- Backend Development for AI Systems  
-- Continuous Learning & Applied Research  
+## ⭐ Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [LogiStack](https://github.com/ddemi-ssena/Softito_Logistack_Project) · [ML research](https://github.com/ddemi-ssena/LogiStack_ML_research) | End-to-end e-commerce data platform: medallion warehouse, Kafka event stream, RFM segmentation and leakage-safe churn prediction served via API | PostgreSQL, Kafka, XGBoost, FastAPI, Streamlit, Docker |
+| [LanternAnalytics API](https://github.com/ddemi-ssena/lantern_analysis_project) | NLP service that analyzes internship reports with a fine-tuned Turkish transformer and spaCy, then generates mentor feedback | Hugging Face, spaCy, FastAPI |
+| [AI News Aggregator](https://github.com/ddemi-ssena/ai_news_aggregator) | LLM agent pipeline that collects, summarizes and ranks AI news against a user profile and emails a daily digest | OpenAI API, PostgreSQL, Docker |
+| [KUTUP](https://github.com/ddemi-ssena/PROPEL-AI-Performance) | HR performance platform with forecasting, risk classification and anomaly detection behind role-based dashboards | FastAPI, Vue 3, Prophet, scikit-learn, GitHub Actions |
+| [Real-Time Threat Detection](https://github.com/ddemi-ssena/Real-Time-Threat-Detection-System) | Context-aware threat detection that combines YOLOv8 with MediaPipe hand tracking to cut false alarms | YOLOv8, MediaPipe, OpenCV |
 
 ---
 
@@ -97,10 +98,9 @@ experimenting with different technologies, domains, and problem settings,.
 
 
 ## 🌱 Currently Learning
-- Advanced ML model deployment  
-- Scalable AI services  
-- Cloud-native application design  
-- MLOps fundamentals  
+- Retrieval-Augmented Generation (RAG) and vector databases  
+- LLM evaluation and fine-tuning (LoRA)  
+- MLOps: model versioning and monitoring  
 
 ---
 
@@ -118,3 +118,4 @@ with people and organizations.
 reliable systems that turn data and ideas into meaningful, responsible, and
 scalable impact.
 
+📫 **Contact:** [LinkedIn](https://www.linkedin.com/in/sena-%C3%B6zi%C5%9Fci/) · [Medium](https://medium.com/@serifesenaozisci)
