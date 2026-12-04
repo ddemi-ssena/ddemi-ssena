@@ -44,7 +44,6 @@ with RAG, and a transparent reception-tier baseline with SHAP explanations inste
 |---|---|---|
 | **[LogiStack](https://github.com/ddemi-ssena/Softito_Logistack_Project)**<br>[ML research ↗](https://github.com/ddemi-ssena/LogiStack_ML_research) | End-to-end e-commerce data platform on ~100K orders: PostgreSQL medallion warehouse, Kafka event stream, RFM customer segmentation and a leakage-safe churn model served through a REST API | PostgreSQL · Kafka · XGBoost · FastAPI · Streamlit · Docker |
 | **[LanternAnalytics API](https://github.com/ddemi-ssena/lantern_analysis_project)** | NLP service that analyzes internship reports with a fine-tuned Turkish transformer and spaCy, then generates feedback for mentors | Hugging Face · spaCy · FastAPI |
-| **[AI News Aggregator](https://github.com/ddemi-ssena/ai_news_aggregator)** | LLM agent pipeline that collects AI news, summarizes it, ranks it against a user profile and emails a daily digest | OpenAI API · PostgreSQL · Docker |
 | **[KUTUP](https://github.com/ddemi-ssena/PROPEL-AI-Performance)** | HR performance platform with forecasting, risk classification and anomaly detection behind role-based dashboards | FastAPI · Vue 3 · Prophet · scikit-learn · GitHub Actions |
 | **[Real-Time Threat Detection](https://github.com/ddemi-ssena/Real-Time-Threat-Detection-System)** | Context-aware threat detection combining YOLOv8 with MediaPipe hand tracking to reduce false alarms | YOLOv8 · MediaPipe · OpenCV |
 
@@ -56,7 +55,6 @@ with RAG, and a transparent reception-tier baseline with SHAP explanations inste
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat&logo=spacy&logoColor=white)
-![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=flat&logo=openai&logoColor=white)
 
 **Machine Learning & Data**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
