@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Sena 👋</h1>
-<h3 align="center">Junior AI/ML Engineer · NLP & LLM Applications</h3>
+<h3 align="center">Junior AI/ML Engineer · Applied Machine Learning & LLM Applications</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sena-%C3%B6zi%C5%9Fci/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -8,11 +8,12 @@
 </p>
 
 I build AI systems that run beyond the notebook, from data pipelines and model training to APIs and deployment.
-My focus is **NLP and LLM applications, especially for Turkish text**, backed by a solid base in data engineering and machine learning.
+I enjoy taking a real problem end to end: shaping the data, choosing and evaluating the model honestly, and serving it as a
+product. My projects span machine learning on tabular data, NLP and LLM applications, and computer vision.
 
 - 💼 **Previously at Etiya** (Software Development Intern): fine-tuned a Turkish transformer model and shipped it as a FastAPI service integrated with Spring Boot
 - 🎓 **B.Sc. Computer Engineering**, İstanbul Sağlık ve Teknoloji Üniversitesi (2026, full scholarship) · SoftITo Data Analytics Program
-- 🔎 **Open to** Junior AI/ML Engineer, NLP Engineer and Data Scientist roles
+- 🔎 **Open to** Junior AI/ML Engineer, Machine Learning Engineer and Data Scientist roles
 
 ---
 
@@ -51,7 +52,7 @@ with RAG, and a transparent reception-tier baseline with SHAP explanations inste
 
 ## 🧰 Tech Stack
 
-**NLP & LLM**<br>
+**ML, NLP & LLM**<br>
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat&logo=spacy&logoColor=white)
@@ -94,4 +95,4 @@ keep a regular fitness routine, and solve sudoku puzzles.
 
 ---
 
-<p align="center"><i>Always happy to talk about NLP, LLM applications and data projects. Reach me on <a href="https://www.linkedin.com/in/sena-%C3%B6zi%C5%9Fci/">LinkedIn</a>.</i></p>
+<p align="center"><i>Always happy to talk about machine learning, AI applications and data projects. Reach me on <a href="https://www.linkedin.com/in/sena-%C3%B6zi%C5%9Fci/">LinkedIn</a>.</i></p>
