@@ -18,8 +18,22 @@ My focus is **NLP and LLM applications, especially for Turkish text**, backed by
 
 ## 🔨 Currently Building
 
-**ScriptScope AI**: a screenplay analysis platform for Turkish and English scripts. It parses screenplay structure (scenes, character cues, dialogue), builds character interaction networks and centrality metrics, and includes an emotion and tone evaluation lab with an annotation guideline and a gold-standard benchmark.
-<br>`Python` `FastAPI` `React` `TypeScript` `Hugging Face` `pytest` · *in active development*
+**ScriptScope**: an AI script-coverage assistant for screenwriters and producers. It turns a screenplay draft into a structured
+coverage report: scene-level emotion and pacing curves, a character interaction graph, similar reference films retrieved
+with RAG, and a transparent reception-tier baseline with SHAP explanations instead of a black-box box-office guess.
+
+| Stage | Status |
+|---|---|
+| MovieSum screenplays merged with TMDB metadata (title + year matching, cleaning) | ✅ Done |
+| Screenplay scene parser with pytest coverage | 🔄 In progress |
+| LLM scene emotion & pacing tagging, benchmarked on hand-labeled scenes | ⏳ Planned |
+| Character interaction graph (NetworkX) | ⏳ Planned |
+| Reception-tier baseline (XGBoost + SHAP) | ⏳ Planned |
+| Similar-film RAG store (vector DB) | ⏳ Planned |
+| Script Doctor agent that writes the coverage report | ⏳ Planned |
+| Local demo UI (FastAPI + Vue) | ⏳ Planned |
+
+`Python` `pandas` `Pydantic` `pytest` `LLM` `RAG` `NetworkX` `XGBoost` `SHAP`
 
 ---
 
