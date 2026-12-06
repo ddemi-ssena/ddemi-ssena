@@ -1,15 +1,16 @@
-<h1 align="center">Hi, I'm Sena 👋</h1>
-<h3 align="center">Junior AI/ML Engineer · Applied Machine Learning & LLM Applications</h3>
+# Hi, I'm Sena 👋
+
+### Junior AI/ML Engineer · Applied Machine Learning & LLM Applications
 
 <p align="center">
+  <a href="https://senaozisci.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/sena-%C3%B6zi%C5%9Fci/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://medium.com/@serifesenaozisci"><img src="https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white" alt="Medium"></a>
   <img src="https://img.shields.io/badge/Open%20to%20work-Istanbul%20%7C%20Remote-2ea44f?style=flat" alt="Open to work">
 </p>
 
-I build AI systems that run beyond the notebook, from data pipelines and model training to APIs and deployment.
-I enjoy taking a real problem end to end: shaping the data, choosing and evaluating the model honestly, and serving it as a
-product. My projects span machine learning on tabular data, NLP and LLM applications, and computer vision.
+I build AI systems that run beyond the notebook, from data pipelines and model training to APIs and deployment.  
+I enjoy taking a real problem end to end: shaping the data, choosing and evaluating the model honestly, and serving it as a product. My projects span machine learning on tabular data, NLP and LLM applications, and computer vision.
 
 - 💼 **Previously at Etiya** (Software Development Intern): fine-tuned a Turkish transformer model and shipped it as a FastAPI service integrated with Spring Boot
 - 🎓 **B.Sc. Computer Engineering**, İstanbul Sağlık ve Teknoloji Üniversitesi (2026, full scholarship) · SoftITo Data Analytics Program
@@ -19,9 +20,7 @@ product. My projects span machine learning on tabular data, NLP and LLM applicat
 
 ## 🔨 Currently Building
 
-**ScriptScope**: an AI script-coverage assistant for screenwriters and producers. It turns a screenplay draft into a structured
-coverage report: scene-level emotion and pacing curves, a character interaction graph, similar reference films retrieved
-with RAG, and a transparent reception-tier baseline with SHAP explanations instead of a black-box box-office guess.
+**ScriptScope**: an AI script-coverage assistant for screenwriters and producers. It turns a screenplay draft into a structured coverage report: scene-level emotion and pacing curves, a character interaction graph, similar reference films retrieved with RAG, and a transparent reception-tier baseline with SHAP explanations instead of a black-box box-office guess.
 
 | Stage | Status |
 |---|---|
@@ -42,7 +41,7 @@ with RAG, and a transparent reception-tier baseline with SHAP explanations inste
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[LogiStack](https://github.com/ddemi-ssena/Softito_Logistack_Project)**<br>[ML research ↗](https://github.com/ddemi-ssena/LogiStack_ML_research) | End-to-end e-commerce data platform on ~100K orders: PostgreSQL medallion warehouse, Kafka event stream, RFM customer segmentation and a leakage-safe churn model served through a REST API | PostgreSQL · Kafka · XGBoost · FastAPI · Streamlit · Docker |
+| **[LogiStack](https://github.com/ddemi-ssena/Softito_Logistack_Project)** [ML research ↗](https://github.com/ddemi-ssena/LogiStack_ML_research) | End-to-end e-commerce data platform on ~100K orders: PostgreSQL medallion warehouse, Kafka event stream, RFM customer segmentation and a leakage-safe churn model served through a REST API | PostgreSQL · Kafka · XGBoost · FastAPI · Streamlit · Docker |
 | **[LanternAnalytics API](https://github.com/ddemi-ssena/lantern_analysis_project)** | NLP service that analyzes internship reports with a fine-tuned Turkish transformer and spaCy, then generates feedback for mentors | Hugging Face · spaCy · FastAPI |
 | **[KUTUP](https://github.com/ddemi-ssena/PROPEL-AI-Performance)** | HR performance platform with forecasting, risk classification and anomaly detection behind role-based dashboards | FastAPI · Vue 3 · Prophet · scikit-learn · GitHub Actions |
 | **[Real-Time Threat Detection](https://github.com/ddemi-ssena/Real-Time-Threat-Detection-System)** | Context-aware threat detection combining YOLOv8 with MediaPipe hand tracking to reduce false alarms | YOLOv8 · MediaPipe · OpenCV |
@@ -87,9 +86,8 @@ Retrieval-Augmented Generation (RAG) and vector databases · LLM evaluation · p
 
 ## 🪷 Beyond Code
 
-I read novels and psychology books, follow films and series, and enjoy learning about other cultures.
-These interests shape how I think about technology that works with people. Away from the screen I go ice skating,
-keep a regular fitness routine, and solve sudoku puzzles.
+I read novels and psychology books, follow films and series, and enjoy learning about other cultures.  
+These interests shape how I think about technology that works with people. Away from the screen I go ice skating, keep a regular fitness routine, and solve sudoku puzzles.
 
 ---
 
