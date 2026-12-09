@@ -43,7 +43,7 @@ I enjoy taking a real problem end to end: shaping the data, choosing and evaluat
 |---|---|---|
 | **[LogiStack](https://github.com/ddemi-ssena/Softito_Logistack_Project)** [ML research ↗](https://github.com/ddemi-ssena/LogiStack_ML_research) | End-to-end e-commerce data platform on ~100K orders: PostgreSQL medallion warehouse, Kafka event stream, RFM customer segmentation and a leakage-safe churn model served through a REST API | PostgreSQL · Kafka · XGBoost · FastAPI · Streamlit · Docker |
 | **[LanternAnalytics API](https://github.com/ddemi-ssena/lantern_analysis_project)** | NLP service that analyzes internship reports with a fine-tuned Turkish transformer and spaCy, then generates feedback for mentors | Hugging Face · spaCy · FastAPI |
-| **[KUTUP](https://github.com/ddemi-ssena/PROPEL-AI-Performance)** | HR performance platform with forecasting, risk classification and anomaly detection behind role-based dashboards | FastAPI · Vue 3 · Prophet · scikit-learn · GitHub Actions |
+| **[KUTUP](https://github.com/ddemi-ssena/PROPEL-AI-Performance)** | HR performance platform that predicts burnout and resignation risk from weekly KPIs and analyzes feedback with a local LLM, behind role-based dashboards | FastAPI · Vue 3 · scikit-learn · Ollama · GitHub Actions |
 | **[Real-Time Threat Detection](https://github.com/ddemi-ssena/Real-Time-Threat-Detection-System)** | Context-aware threat detection combining YOLOv8 with MediaPipe hand tracking to reduce false alarms | YOLOv8 · MediaPipe · OpenCV |
 
 ---
