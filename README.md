@@ -78,12 +78,6 @@ I enjoy taking a real problem end to end: shaping the data, choosing and evaluat
 
 ---
 
-## 🌱 Currently Learning
-
-Parameter-efficient fine-tuning (LoRA) · MLOps: model monitoring in production
-
----
-
 ## 🪷 Beyond Code
 
 I read novels and psychology books, follow films and series, and enjoy learning about other cultures.  
